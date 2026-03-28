@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+tf-env/
+models/*.h5
+models/*.keras
+outputs/
